@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plastik Coin | Meme Coin for the Planet</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #ffffff;
+    }
+    header {
+      text-align: center;
+      padding: 80px 20px;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 30px;
+      background: #00e676;
+      color: #000;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background: rgba(0,0,0,0.4);
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo.png" alt="Plastik Coin Logo" style="width:120px; margin-bottom:20px;" />
+    <h1>🧴 Plastik Coin</h1>
+    <p id="tagline">The Meme Coin Turning Plastic Waste Into Internet Culture</p>
+    <div style="margin-top:15px;">
+      <button onclick="setLang('en')" class="btn" style="margin-right:10px;">EN</button>
+      <button onclick="setLang('id')" class="btn">ID</button>
+    </div>
+    <a href="#about" class="btn">Explore</a>
+  </header>
+
+  <section id="about">
+    <div class="card">
+      <h2 id="aboutTitle">What is Plastik Coin?</h2>
+      <p id="aboutText">
+        Plastik Coin is an environment-themed meme coin inspired by the global plastic waste crisis.
+        Blending humor, satire, and crypto culture, Plastik Coin represents how something often
+        underestimated can still create massive impact.
+      </p>
+      <img src="meme-coin.png" alt="Plastik Coin Meme" style="width:220px; display:block; margin:20px auto;" />
+    </div>
+  </section>
+
+  <section>
+    <h2>Why Plastik Coin?</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>🌍 Eco Meme</h3>
+        <p>A meme coin with a message: raise awareness about plastic waste while having fun.</p>
+      </div>
+      <div class="card">
+        <h3>😂 Internet Culture</h3>
+        <p>Powered by memes, community jokes, and viral energy.</p>
+      </div>
+      <div class="card">
+        <h3>🚀 Community Driven</h3>
+        <p>No suits, no corporations. Just pure community momentum.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="card">
+      <h2>Slogan</h2>
+      <p style="text-align:center; font-size:1.4rem; font-weight:bold;">
+        Reduce. Reuse. Rekt.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tokenomics</h2>
+    <div class="grid">
+      <div class="card"><h3>Total Supply</h3><p>1,000,000,000 PLASTIK</p></div>
+      <div class="card"><h3>Liquidity</h3><p>50%</p></div>
+      <div class="card"><h3>Community</h3><p>40%</p></div>
+      <div class="card"><h3>Eco & Charity</h3><p>10%</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Roadmap</h2>
+    <div class="grid">
+      <div class="card"><h3>Phase 1</h3><p>Launch meme, build community, social media hype.</p></div>
+      <div class="card"><h3>Phase 2</h3><p>Token launch, partnerships, NFT plastics.</p></div>
+      <div class="card"><h3>Phase 3</h3><p>Eco-campaigns, charity collabs, global meme domination.</p></div>
+    </div>
+  </section>
+
+  <section id="whitepaper">
+    <div class="card">
+      <h2>Whitepaper</h2>
+      <p>
+        Plastik Coin is built as a community-driven meme token with an environmental narrative.
+        The project focuses on awareness, virality, and decentralized ownership rather than promises of profit.
+      </p>
+      <p><strong>Slogan:</strong> Reduce. Reuse. Rekt.</p>
+      <p>This project is experimental and purely meme-based.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Plastik Coin. Made of memes, not financial advice.</p>
+  </footer>
+
+<script>
+    const content = {
+      en: {
+        tagline: "The Meme Coin Turning Plastic Waste Into Internet Culture",
+        aboutTitle: "What is Plastik Coin?",
+        aboutText: "Plastik Coin is an environment-themed meme coin inspired by the global plastic waste crisis. Blending humor, satire, and crypto culture, Plastik Coin represents how something often underestimated can still create massive impact."
+      },
+      id: {
+        tagline: "Meme Coin yang Mengubah Sampah Plastik Jadi Budaya Internet",
+        aboutTitle: "Apa itu Plastik Coin?",
+        aboutText: "Plastik Coin adalah meme coin bertema lingkungan yang terinspirasi dari krisis sampah plastik global. Menggabungkan humor, satire, dan budaya crypto, Plastik Coin menunjukkan bahwa sesuatu yang sering diremehkan bisa punya dampak besar."
+      }
+    };
+
+    function setLang(lang) {
+      document.getElementById('tagline').innerText = content[lang].tagline;
+      document.getElementById('aboutTitle').innerText = content[lang].aboutTitle;
+      document.getElementById('aboutText').innerText = content[lang].aboutText;
+    }
+  </script>
+</body>
+</html>
